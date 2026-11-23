@@ -26,16 +26,10 @@ class WCT {
     }
 
 // Konvertera m/s till km/h
-    static int mpTillKmh(double mps) {
+    static double mpTillKmh(double mps) {
 
-     return (int)(3.6 * mps);
-
-}
-
-// Konvertera km/h till m/s
-static int kmhTillMp(double kmph) {
-
-    return (int)(0.277778 * kmph);
+     return (double)(3.6 * mps);
 
 }
+
 }
