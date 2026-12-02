@@ -42,4 +42,13 @@ class WCT {
 
 }
 
+// Metod för menyn, printa välkomstmeddelande och alternativ att räkna köldeffekten eller att avsluta programmet
+static void visaMeny ()
+    {
+        Console.WriteLine ("Välkommnen till denna Vindchill kalkylator!");
+        Console.WriteLine ("Vänligen välj en av dessa två menyalternativ");
+        Console.WriteLine ("1. Räkna köldeffekten");
+        Console.WriteLine ("2. Avsluta programmet");
+    }
+
 }
