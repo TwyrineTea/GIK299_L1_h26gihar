@@ -55,6 +55,8 @@ static void visaMeny ()
         Console.WriteLine ("2. Avsluta programmet");
     }
 
+
+// Metod för att koppla loopen till programmet
 static void exekvera () {
 
                 // Ber användaren om input data för att räkna ut köldeffekten
