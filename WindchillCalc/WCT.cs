@@ -3,6 +3,14 @@ class WCT {
 
 // Skapade startpunkt (metod) för programmet
     static void Main (string [] args) {
+
+        // Loopa programmet så länge användaren inte väljer att avsluta programmet
+        bool runProgrammet = true
+        while (runProgrammet)
+        {
+            visaMeny();
+            int urval = int.Parse(Console.ReadLine());
+        }
         
         Console.WriteLine ("Vad är utetemperaturen i celcius?");
         double uteTemp = double.Parse(Console.ReadLine());
@@ -45,7 +53,7 @@ class WCT {
 // Metod för menyn, printa välkomstmeddelande och alternativ att räkna köldeffekten eller att avsluta programmet
 static void visaMeny ()
     {
-        Console.WriteLine ("Välkommnen till denna Vindchill kalkylator!");
+        Console.WriteLine ("Välkommnen till denna köldeffekt kalkylator!");
         Console.WriteLine ("Vänligen välj en av dessa två menyalternativ");
         Console.WriteLine ("1. Räkna köldeffekten");
         Console.WriteLine ("2. Avsluta programmet");
