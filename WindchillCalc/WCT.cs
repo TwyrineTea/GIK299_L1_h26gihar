@@ -10,6 +10,11 @@ class WCT {
         {
             visaMeny();
             int urval = int.Parse(Console.ReadLine());
+            if (urval == 2)
+            {
+                runProgrammet = false;
+                continue;
+            }
         }
         
         Console.WriteLine ("Vad är utetemperaturen i celcius?");
