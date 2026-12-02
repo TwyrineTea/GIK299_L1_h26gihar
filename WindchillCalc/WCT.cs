@@ -10,12 +10,24 @@ class WCT {
         {
             visaMeny();
             int urval = int.Parse(Console.ReadLine());
-            if (urval == 2)
+
+            // La till en switch, om värdet gör alternativ 1, kör programmet. Alternativ 2, avsluta.
+            switch (urval)
             {
+                case 1: 
+                runProgrammet = true;
+                Console.WriteLine ("Nu startar programmet!");
+                break;
+                case 2:
                 runProgrammet = false;
-                continue;
+                Console.WriteLine("Nu stänger programmet!");
+                break;
+                default:
+                Console.WriteLine ("Ej valbart alternativ. Försök igen?");
+                break;
             }
 
+            // Ber användaren om input data för att räkna ut köldeffekten
             Console.WriteLine ("Vad är utetemperaturen i celcius?");
             double uteTemp = double.Parse(Console.ReadLine());
             Console.WriteLine ("Vad är vindhastigheten ?");
