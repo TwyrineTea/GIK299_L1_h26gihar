@@ -5,7 +5,7 @@ class WCT {
     static void Main (string [] args) {
 
         // Loopa programmet så länge användaren inte väljer att avsluta programmet
-        bool runProgrammet = true
+        bool runProgrammet = true;
         while (runProgrammet)
         {
             visaMeny();
@@ -30,7 +30,6 @@ class WCT {
         Console.WriteLine("Konverterat blir vindhastigheten i km/h: " + vindHast + "km/h");
         Console.WriteLine("Temperaturen känns som: " + vindChill + " Celcius");
         Console.ReadLine ();
-
 
     }
 
