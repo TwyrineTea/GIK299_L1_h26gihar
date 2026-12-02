@@ -74,9 +74,9 @@ static void exekvera () {
             // Utför uträkningen
             double vindChill = Calc(uteTemp, vindHast);
 
-            // Skriver ut resultatet
+            // Skriver ut resultatet + korta ner utskrivet svar till en decimal
             Console.WriteLine("Konverterat blir vindhastigheten i km/h: " + vindHast + "km/h");
-            Console.WriteLine("Temperaturen känns som: " + vindChill + " Celcius");
+            Console.WriteLine("Temperaturen känns som: " + vindChill.ToString("F1") + " Celcius");
             Console.ReadLine ();
 }
 }
