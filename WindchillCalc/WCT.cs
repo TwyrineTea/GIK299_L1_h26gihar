@@ -15,27 +15,29 @@ class WCT {
                 runProgrammet = false;
                 continue;
             }
+
+            Console.WriteLine ("Vad är utetemperaturen i celcius?");
+            double uteTemp = double.Parse(Console.ReadLine());
+            Console.WriteLine ("Vad är vindhastigheten ?");
+            double vindHast = double.Parse (Console.ReadLine());
+            Console.WriteLine ("Är det m/s eller km/h?");
+            string vindTyp = Console.ReadLine ();
+
+            // Om användaren har skrivit vindhastigheten som m/s, konvertera till km/h
+            if (vindTyp == "m/s")
+            {
+                vindHast = mpTillKmh(vindHast);
+            }
+
+            // Utför uträkningen
+            double vindChill = Calc(uteTemp, vindHast);
+
+            // Skriver ut resultatet
+            Console.WriteLine("Konverterat blir vindhastigheten i km/h: " + vindHast + "km/h");
+            Console.WriteLine("Temperaturen känns som: " + vindChill + " Celcius");
+            Console.ReadLine ();
+
         }
-        
-        Console.WriteLine ("Vad är utetemperaturen i celcius?");
-        double uteTemp = double.Parse(Console.ReadLine());
-        Console.WriteLine ("Vad är vindhastigheten ?");
-        double vindHast = double.Parse (Console.ReadLine());
-        Console.WriteLine ("Är det m/s eller km/h?");
-        string vindTyp = Console.ReadLine ();
-
-        // Om användaren har skrivit vindhastigheten som m/s, konvertera till km/h
-        if (vindTyp == "m/s")
-        {
-            vindHast = mpTillKmh(vindHast);
-        }
-
-        double vindChill = Calc(uteTemp, vindHast);
-
-        Console.WriteLine("Konverterat blir vindhastigheten i km/h: " + vindHast + "km/h");
-        Console.WriteLine("Temperaturen känns som: " + vindChill + " Celcius");
-        Console.ReadLine ();
-
     }
 
 // Formulan:13.12 + 0.6215 * T - 11.37 * V^0.16 + 0.3965 * T * V^0.16
