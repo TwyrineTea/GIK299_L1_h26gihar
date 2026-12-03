@@ -9,7 +9,10 @@ class WCT {
         while (runProgrammet)
         {
             visaMeny();
-            int urval = int.Parse(Console.ReadLine());
+            int urval;
+
+            while (!int.TryParse(Console.ReadLine(), out urval))
+            {Console.WriteLine ("Ej giltligt alternativ. Försök igen!");}
 
             // La till en switch, om värdet gör alternativ 1, kör programmet. Alternativ 2, avsluta.
             switch (urval)
@@ -60,7 +63,7 @@ static void visaMeny ()
 static void exekvera () {
 
             double uteTemp,vindHast;
-            
+
                 // Ber användaren om input data för att räkna ut köldeffekten
             Console.WriteLine ("Vad är utetemperaturen i celcius?");
             while (!double.TryParse(Console.ReadLine(),out uteTemp))
