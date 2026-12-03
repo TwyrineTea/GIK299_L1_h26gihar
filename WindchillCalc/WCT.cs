@@ -1,4 +1,6 @@
 ﻿
+using Microsoft.Extensions.Configuration;
+
 class WCT {
 
 // Skapade startpunkt (metod) för programmet
@@ -79,6 +81,20 @@ static void exekvera () {
             // Skriver ut resultatet + korta ner utskrivet svar till en decimal
             Console.WriteLine("Konverterat blir vindhastigheten i km/h: " + vindHast + "km/h");
             Console.WriteLine("Temperaturen känns som: " + vindChill.ToString("F1") + " Celcius");
+
+            // Visar siffran på en generell skala hur kallt det är
+            if (vindChill > -25)
+            {Console.WriteLine ("Det är kallt!");}
+
+            else if (vindChill >= -35 && vindChill <= -25)
+            {Console.WriteLine ("Det är väldigt kallt!");}
+
+            else if (vindChill >= -60 && vindChill <= -36)
+            {Console.WriteLine ("Risk för förfrysning!");}
+
+            else
+            {Console.WriteLine ("Hög risk för förfrysning!");}
+
             Console.ReadLine ();
 }
 }
