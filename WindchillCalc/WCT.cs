@@ -11,6 +11,7 @@ class WCT {
             visaMeny();
             int urval;
 
+            // Loopa tills användaren skriver ett giltligt accepterat format
             while (!int.TryParse(Console.ReadLine(), out urval))
             {Console.WriteLine ("Ej giltligt alternativ. Försök igen!");}
 
