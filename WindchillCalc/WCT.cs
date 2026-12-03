@@ -1,6 +1,4 @@
 ﻿
-using Microsoft.Extensions.Configuration;
-
 class WCT {
 
 // Skapade startpunkt (metod) för programmet
@@ -61,11 +59,17 @@ static void visaMeny ()
 // Metod för att koppla loopen till programmet
 static void exekvera () {
 
+            double uteTemp,vindHast;
+            
                 // Ber användaren om input data för att räkna ut köldeffekten
             Console.WriteLine ("Vad är utetemperaturen i celcius?");
-            double uteTemp = double.Parse(Console.ReadLine());
+            while (!double.TryParse(Console.ReadLine(),out uteTemp))
+            {Console.WriteLine ("Ej giltlig formatering. Försök igen!");}
+
             Console.WriteLine ("Vad är vindhastigheten ?");
-            double vindHast = double.Parse (Console.ReadLine());
+            while (!double.TryParse(Console.ReadLine(),out vindHast))
+            {Console.WriteLine ("Ej giltlig formatering. Försök igen!");}
+
             Console.WriteLine ("Är det m/s eller km/h?");
             string vindTyp = Console.ReadLine ();
 
