@@ -13,7 +13,7 @@ class WCT {
 
             // Loopa tills användaren skriver ett giltligt accepterat format
             while (!int.TryParse(Console.ReadLine(), out urval))
-            {Console.WriteLine ("Ej giltligt alternativ. Försök igen!");}
+            {Console.WriteLine ("Ej giltigt alternativ. Försök igen!");}
 
             // La till en switch, om värdet gör alternativ 1, kör programmet. Alternativ 2, avsluta.
             switch (urval)
@@ -53,7 +53,7 @@ class WCT {
 // Metod för menyn, printa välkomstmeddelande och alternativ att räkna köldeffekten eller att avsluta programmet
 static void visaMeny ()
     {
-        Console.WriteLine ("Välkommnen till denna köldeffekt kalkylator!");
+        Console.WriteLine ("Välkommen till denna köldeffekt kalkylator!");
         Console.WriteLine ("Vänligen välj en av dessa två menyalternativ");
         Console.WriteLine ("1. Räkna köldeffekten");
         Console.WriteLine ("2. Avsluta programmet");
@@ -66,7 +66,7 @@ static void exekvera () {
             double uteTemp,vindHast;
 
                 // Ber användaren om input data för att räkna ut köldeffekten
-            Console.WriteLine ("Vad är utetemperaturen i celcius?");
+            Console.WriteLine ("Vad är utetemperaturen i celsius?");
             while (!double.TryParse(Console.ReadLine(),out uteTemp))
             {Console.WriteLine ("Ej giltlig formatering. Försök igen!");}
 
@@ -97,7 +97,7 @@ static void exekvera () {
             else if (vindChill >= -35 && vindChill <= -25)
             {Console.WriteLine ("Det är väldigt kallt!");}
 
-            else if (vindChill >= -60 && vindChill <= -35)
+            else if (vindChill >= -60 && vindChill < -35)
             {Console.WriteLine ("Risk för förfrysning!");}
 
             else
