@@ -74,8 +74,22 @@ static void exekvera () {
             while (!double.TryParse(Console.ReadLine(),out vindHast))
             {Console.WriteLine ("Ej giltlig formatering. Försök igen!");}
 
+            // Kollar att användaren skrivit en giltlig enhet
             Console.WriteLine ("Är det m/s eller km/h?");
-            string vindTyp = Console.ReadLine ();
+            bool testFormat = true;
+            string vindTyp = "";
+            while (testFormat)
+            {
+                vindTyp = Console.ReadLine ();
+                if (vindTyp == "m/s" || vindTyp == "km/h")
+            {
+                testFormat = false;
+            }
+                else
+            {
+                Console.WriteLine ("Ej giltlig formatering. Försök igen!");
+            }
+            }
 
             // Om användaren har skrivit vindhastigheten som m/s, konvertera till km/h
             if (vindTyp == "m/s")
