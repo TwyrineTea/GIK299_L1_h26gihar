@@ -97,7 +97,7 @@ static void exekvera () {
             else if (vindChill >= -35 && vindChill <= -25)
             {Console.WriteLine ("Det är väldigt kallt!");}
 
-            else if (vindChill >= -60 && vindChill <= -36)
+            else if (vindChill >= -60 && vindChill <= -35)
             {Console.WriteLine ("Risk för förfrysning!");}
 
             else
