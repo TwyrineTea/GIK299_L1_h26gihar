@@ -20,15 +20,15 @@ class WCT {
             {
                 case 1: 
                 runProgrammet = true;
-                Console.WriteLine ("Nu startar programmet!");
+                Console.WriteLine ("\nNu startar programmet!");
                 exekvera ();
                 break;
                 case 2:
                 runProgrammet = false;
-                Console.WriteLine("Nu stänger programmet!");
+                Console.WriteLine("\nNu stänger programmet!");
                 break;
                 default:
-                Console.WriteLine ("Ej valbart alternativ. Försök igen?");
+                Console.WriteLine ("\nEj valbart alternativ. Försök igen?");
                 break;
             }
         }
@@ -53,8 +53,8 @@ class WCT {
 // Metod för menyn, printa välkomstmeddelande och alternativ att räkna köldeffekten eller att avsluta programmet
 static void visaMeny ()
     {
-        Console.WriteLine ("Välkommen till denna köldeffekt kalkylator!");
-        Console.WriteLine ("Vänligen välj en av dessa två menyalternativ");
+        Console.WriteLine ("\nVälkommen till denna köldeffekt kalkylator!");
+        Console.WriteLine ("\nVänligen välj en av dessa två menyalternativ");
         Console.WriteLine ("1. Räkna köldeffekten");
         Console.WriteLine ("2. Avsluta programmet");
     }
@@ -66,16 +66,16 @@ static void exekvera () {
             double uteTemp,vindHast;
 
                 // Ber användaren om input data för att räkna ut köldeffekten
-            Console.WriteLine ("Vad är utetemperaturen i celsius?");
+            Console.WriteLine ("\nVad är utetemperaturen i celsius?");
             while (!double.TryParse(Console.ReadLine(),out uteTemp))
-            {Console.WriteLine ("Ej giltlig formatering. Försök igen!");}
+            {Console.WriteLine ("\nEj giltlig formatering. Försök igen!");}
 
-            Console.WriteLine ("Vad är vindhastigheten ?");
-            while (!double.TryParse(Console.ReadLine(),out vindHast))
-            {Console.WriteLine ("Ej giltlig formatering. Försök igen!");}
+            Console.WriteLine ("\nVad är vindhastigheten ?");
+            while (!double.TryParse(Console.ReadLine(),out vindHast) || vindHast < 0)
+            {Console.WriteLine ("\nEj giltlig formatering. Försök igen!");}
 
             // Kollar att användaren skrivit en giltlig enhet
-            Console.WriteLine ("Är det m/s eller km/h?");
+            Console.WriteLine ("\nÄr det m/s eller km/h?");
             bool testFormat = true;
             string vindTyp = "";
             while (testFormat)
@@ -87,7 +87,7 @@ static void exekvera () {
             }
                 else
             {
-                Console.WriteLine ("Ej giltlig formatering. Försök igen!");
+                Console.WriteLine ("\nEj giltlig formatering. Försök igen!");
             }
             }
 
@@ -101,7 +101,7 @@ static void exekvera () {
             double vindChill = Calc(uteTemp, vindHast);
 
             // Skriver ut resultatet + korta ner utskrivet svar till en decimal
-            Console.WriteLine("Konverterat blir vindhastigheten i km/h: " + vindHast + "km/h");
+            Console.WriteLine("\nVindhastigheten är: " + vindHast + "km/h");
             Console.WriteLine("Temperaturen känns som: " + vindChill.ToString("F1") + " Celcius");
 
             // Visar siffran på en generell skala hur kallt det är
